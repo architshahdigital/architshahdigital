@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg?v=3" width="100%" alt="Archit Shah. AI-native digital marketing strategist, Kolkata." />
 </picture>
 
-I turn AI workflows into brand growth. For the last 3+ years I have been building AI-integrated content and growth systems across D2C, e-commerce and sports media, and shipping the web assets to match.
+I turn AI workflows into brand growth. I build AI-integrated content and growth systems across D2C, e-commerce and sports media, and I have spent 3+ years driving performance marketing, SEO and scroll-stopping creative, then shipping the web assets to match.
 
 [Portfolio](https://architshahdigital.com) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/architshahdigital) &nbsp;·&nbsp; [BrewYourSip](https://brewyoursip.com) &nbsp;·&nbsp; [architshh10@gmail.com](mailto:architshh10@gmail.com)
 
