@@ -2,15 +2,11 @@
 
 <img src="assets/hero.svg" width="100%" alt="Archit Shah, AI-native Digital Marketing Strategist" />
 
-<br /><br />
-
-<a href="https://linkedin.com/in/architshahdigital"><img src="https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=22d3ee" alt="LinkedIn" /></a>
-<a href="https://architshahdigital.com"><img src="https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=googlechrome&logoColor=a78bfa" alt="Portfolio" /></a>
-<a href="https://brewyoursip.com"><img src="https://img.shields.io/badge/BrewYourSip-161b22?style=for-the-badge&logo=shopify&logoColor=34d399" alt="BrewYourSip" /></a>
-<a href="https://instagram.com/archit.aimarketer"><img src="https://img.shields.io/badge/Instagram-161b22?style=for-the-badge&logo=instagram&logoColor=f472b6" alt="Instagram" /></a>
-<a href="mailto:architshh10@gmail.com"><img src="https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=f0883e" alt="Email" /></a>
-
-<br /><br />
+<a href="https://linkedin.com/in/architshahdigital"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn" /></a>
+<a href="https://architshahdigital.com"><img src="assets/btn-web.svg" height="44" alt="Portfolio" /></a>
+<a href="https://brewyoursip.com"><img src="assets/btn-tea.svg" height="44" alt="BrewYourSip" /></a>
+<a href="https://instagram.com/archit.aimarketer"><img src="assets/btn-instagram.svg" height="44" alt="Instagram" /></a>
+<a href="mailto:architshh10@gmail.com"><img src="assets/btn-mail.svg" height="44" alt="Email" /></a>
 
 Building AI-integrated content and growth systems across D2C, e-commerce and sports media.<br />
 3+ years driving performance marketing, SEO and scroll-stopping creative, and shipping the web assets to match.
@@ -49,18 +45,10 @@ Building AI-integrated content and growth systems across D2C, e-commerce and spo
 
 ### Featured work
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://brewyoursip.com">BrewYourSip</a></h4>
-      D2C tea brand I founded and scaled from zero. I built the storefront, brand identity, Amazon Brand Store and the full AI-integrated marketing engine behind it.
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://architshahdigital.com">architshahdigital.com</a></h4>
-      My portfolio, with case studies across performance marketing, SEO and AI content workflows.
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://brewyoursip.com"><img src="assets/card-brewyoursip.svg" width="49%" alt="BrewYourSip: D2C tea brand I founded and scaled from zero" /></a>
+  <a href="https://architshahdigital.com"><img src="assets/card-portfolio.svg" width="49%" alt="architshahdigital.com: my portfolio" /></a>
+</p>
 
 ### Education and certifications
 

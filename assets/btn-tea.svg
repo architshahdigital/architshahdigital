@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="189" height="48" viewBox="0 0 189 48" role="img" aria-label="BrewYourSip">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399" stop-opacity="0.9"/><stop offset="1" stop-color="#34d399" stop-opacity="0.2"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.12"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="1" y="1" width="187" height="46" rx="13"/></clipPath>
+</defs>
+<rect x="1" y="1" width="187" height="46" rx="13" fill="#161b22" stroke="url(#b)" stroke-width="1.5"/>
+<g clip-path="url(#c)"><rect y="0" width="60" height="48" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-80;269;269" keyTimes="0;0.35;1" dur="5s" begin="0.8s" repeatCount="indefinite"/></rect></g>
+<g transform="translate(30 24)"><g fill="none" stroke="#34d399" stroke-width="1.8" stroke-linecap="round"><path d="M-10 -2 H7 V3 A8 8 0 0 1 -1 11 H-2 A8 8 0 0 1 -10 3 Z"/><path d="M7 0 H9 A3 3 0 0 1 9 6 H6"/><path d="M-5 -6 Q-7 -9 -5 -12 M0 -6 Q-2 -9 0 -12"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></path></g></g>
+<text x="52" y="30" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">BrewYourSip</text>
+</svg>

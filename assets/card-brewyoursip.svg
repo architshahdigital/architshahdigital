@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290" role="img" aria-label="BrewYourSip: D2C tea brand I founded and scaled from zero. I built the storefront, brand identity, Amazon Brand Store and the full AI-integrated marketing engine behind it.">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<radialGradient id="glow2" cx="0.12" cy="0.2" r="0.6"><stop offset="0" stop-color="#34d399" stop-opacity="0.22"/><stop offset="1" stop-color="#34d399" stop-opacity="0"/></radialGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#34d399"/><stop offset="0.6" stop-color="#30363d"/><stop offset="1" stop-color="#30363d"/></linearGradient>
+<clipPath id="cl"><rect width="600" height="290" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#cl)" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif">
+<rect width="600" height="290" fill="url(#bg)"/>
+<rect width="600" height="290" fill="url(#glow2)"><animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite"/></rect>
+<path d="M56 72 q-7 -10 0 -20 q7 -10 0 -20" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="2.6s" begin="0.0s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 6;0 -8" dur="2.6s" begin="0.0s" repeatCount="indefinite"/></path><path d="M70 72 q-7 -10 0 -20 q7 -10 0 -20" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="2.6s" begin="0.6s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 6;0 -8" dur="2.6s" begin="0.6s" repeatCount="indefinite"/></path><path d="M84 72 q-7 -10 0 -20 q7 -10 0 -20" fill="none" stroke="#34d399" stroke-width="2.4" stroke-linecap="round" opacity="0"><animate attributeName="opacity" values="0;0.9;0" dur="2.6s" begin="1.2s" repeatCount="indefinite"/><animateTransform attributeName="transform" type="translate" values="0 6;0 -8" dur="2.6s" begin="1.2s" repeatCount="indefinite"/></path><path d="M40 78 H94 V90 A26 26 0 0 1 68 116 H66 A26 26 0 0 1 40 90 Z" fill="#34d399" fill-opacity="0.15" stroke="#34d399" stroke-width="2.4"/><path d="M94 84 H100 A8 8 0 0 1 100 100 H91" fill="none" stroke="#34d399" stroke-width="2.4"/><ellipse cx="67" cy="122" rx="36" ry="5" fill="none" stroke="#34d399" stroke-opacity="0.5" stroke-width="2"/>
+<text x="140" y="74" font-family="Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="13" letter-spacing="3" fill="#34d399">D2C TEA BRAND</text>
+<text x="140" y="108" font-size="30" font-weight="800" fill="#ffffff">BrewYourSip</text>
+<line x1="34" y1="148" x2="566" y2="148" stroke="#30363d"/>
+<text x="34" y="186" font-size="17" fill="#c9d1d9">D2C tea brand I founded and scaled from zero. I built the</text><text x="34" y="211" font-size="17" fill="#c9d1d9">storefront, brand identity, Amazon Brand Store and the full</text><text x="34" y="236" font-size="17" fill="#c9d1d9">AI-integrated marketing engine behind it.</text>
+<text x="34" y="266" font-family="Menlo, Consolas, 'DejaVu Sans Mono', 'Liberation Mono', monospace" font-size="14" fill="#34d399">brewyoursip.com ↗</text>
+<rect x="0.75" y="0.75" width="598.5" height="288.5" rx="18" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+</g>
+</svg>

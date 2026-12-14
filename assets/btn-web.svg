@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="159" height="48" viewBox="0 0 159 48" role="img" aria-label="Portfolio">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0.9"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0.2"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.12"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="1" y="1" width="157" height="46" rx="13"/></clipPath>
+</defs>
+<rect x="1" y="1" width="157" height="46" rx="13" fill="#161b22" stroke="url(#b)" stroke-width="1.5"/>
+<g clip-path="url(#c)"><rect y="0" width="60" height="48" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-80;239;239" keyTimes="0;0.35;1" dur="5s" begin="0.4s" repeatCount="indefinite"/></rect></g>
+<g transform="translate(30 24)"><g fill="none" stroke="#a78bfa" stroke-width="1.8"><circle r="10"/><ellipse rx="4.5" ry="10"/><line x1="-10" y1="0" x2="10" y2="0"/><path d="M-8.5 -5 H8.5 M-8.5 5 H8.5"/></g></g>
+<text x="52" y="30" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#e6edf3">Portfolio</text>
+</svg>

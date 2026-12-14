@@ -272,7 +272,7 @@ def hero():
 
 # ======================= TERMINAL =======================
 def terminal():
-    W, H = 1200, 470
+    W, H = 1200, 520
     rows = [
         ("OS", "macOS / AI Agent Core"),
         ("Role", "AI-Native Growth PM &amp; Marketer"),
@@ -283,11 +283,11 @@ def terminal():
         ("Active", "Course Upgrader AI Agent"),
         ("Base", "Kolkata, India (UTC+05:30)"),
     ]
-    x = 470
-    y0 = 140
+    x = 480
+    y0 = 150
     lines = []
     lines.append(
-        f'<text x="{x}" y="104" font-size="18"><tspan fill="{GREEN}">archit</tspan><tspan fill="#8b949e">@</tspan><tspan fill="{CYAN}">ai-core</tspan><tspan fill="#8b949e"> ~ $ </tspan><tspan fill="#e6edf3">neofetch</tspan></text>'
+        f'<text x="{x}" y="112" font-size="18"><tspan fill="{GREEN}">archit</tspan><tspan fill="#8b949e">@</tspan><tspan fill="{CYAN}">ai-core</tspan><tspan fill="#8b949e"> ~ $ </tspan><tspan fill="#e6edf3">neofetch</tspan></text>'
     )
     lines.append(f'<line x1="{x}" y1="{y0 - 14}" x2="{x + 430}" y2="{y0 - 14}" stroke="#30363d"/>')
     for i, (k, v) in enumerate(rows):
@@ -316,7 +316,7 @@ def terminal():
         f'<rect x="{x + 568}" y="{sy + 13}" width="9" height="17" fill="{CYAN}" opacity="0"><animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.01;0.5;0.51" begin="{b2 + 2.6:.2f}s" dur="1s" repeatCount="indefinite"/></rect>'
         f"</g>"
     )
-    gl = globe(230, 262, 150, math.radians(-22), 3, GREEN)
+    gl = globe(230, 285, 150, math.radians(-22), 3, GREEN)
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-labelledby="t d">
 <title id="t">neofetch: Archit Shah's stack</title>
 <desc id="d">Terminal card with a rotating 3D wireframe globe and Archit's role, focus areas and tools.</desc>
@@ -331,16 +331,27 @@ def terminal():
 <line x1="0" y1="48" x2="{W}" y2="48" stroke="#30363d"/>
 <circle cx="30" cy="24" r="7" fill="#ff5f57"/><circle cx="54" cy="24" r="7" fill="#febc2e"/><circle cx="78" cy="24" r="7" fill="#28c840"/>
 <text x="{W / 2}" y="30" text-anchor="middle" font-family="{MONO}" font-size="15" fill="#8b949e">archit@ai-core: ~</text>
-<circle cx="230" cy="262" r="200" fill="url(#halo)"><animate attributeName="r" values="185;205;185" dur="5s" repeatCount="indefinite"/></circle>
-<circle cx="230" cy="262" r="150" fill="url(#sph)" stroke="{GREEN}" stroke-opacity="0.5" stroke-width="1.5"/>
+<circle cx="230" cy="285" r="200" fill="url(#halo)"><animate attributeName="r" values="185;205;185" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="230" cy="285" r="150" fill="url(#sph)" stroke="{GREEN}" stroke-opacity="0.5" stroke-width="1.5"/>
 <g fill="none" stroke-linecap="round">{gl}</g>
-<ellipse cx="230" cy="262" rx="190" ry="46" fill="none" stroke="{CYAN}" stroke-opacity="0.35" stroke-dasharray="3 6" transform="rotate(-18 230 262)"><animate attributeName="stroke-dashoffset" values="0;-90" dur="4s" repeatCount="indefinite"/></ellipse>
-<circle r="5" fill="{CYAN}" filter="url(#glow)"><animateMotion dur="5s" repeatCount="indefinite" path="M410 203 A190 46 -18 1 1 50 321 A190 46 -18 1 1 410 203"/></circle>
+<ellipse cx="230" cy="285" rx="190" ry="46" fill="none" stroke="{CYAN}" stroke-opacity="0.35" stroke-dasharray="3 6" transform="rotate(-18 230 285)"><animate attributeName="stroke-dashoffset" values="0;-90" dur="4s" repeatCount="indefinite"/></ellipse>
+<circle r="5" fill="{CYAN}" filter="url(#glow)"><animateMotion dur="5s" repeatCount="indefinite" path="M410.7 226.3 A190 46 -18 1 1 49.3 343.7 A190 46 -18 1 1 410.7 226.3"/></circle>
 <g font-family="{MONO}">{''.join(lines)}</g>
 <rect x="0.75" y="0.75" width="{W - 1.5}" height="{H - 1.5}" rx="16" fill="none" stroke="#30363d" stroke-width="1.5"/>
 </g>
 </svg>"""
     write("terminal.svg", svg)
+
+
+def text_w(t, size=17):
+    w = 0
+    for ch in t:
+        if ch in "ilIj.,()'|": w += 0.28
+        elif ch == " ": w += 0.28
+        elif ch in "mwMW": w += 0.85
+        elif ch.isupper() or ch.isdigit(): w += 0.66
+        else: w += 0.54
+    return w * size
 
 
 # ======================= TOOLS MARQUEE =======================
@@ -359,7 +370,7 @@ def tools():
         x = 0
         pills = []
         for name, c in items:
-            w = 26 + len(name) * 9.6 + 22
+            w = 36 + text_w(name) + 22
             pills.append(
                 f'<g transform="translate({f(x)} 0)"><rect width="{f(w)}" height="44" rx="22" fill="#161b22" stroke="{c}" stroke-opacity="0.55"/>'
                 f'<circle cx="22" cy="22" r="5" fill="{c}"/><text x="36" y="28.5" font-size="17" fill="#e6edf3">{name}</text></g>'
@@ -382,9 +393,9 @@ def tools():
 </defs>
 <g clip-path="url(#card)" font-family="{SANS}">
 <rect width="{W}" height="{H}" fill="#0d1117"/>
-<text x="28" y="34" font-family="{MONO}" font-size="13" fill="#8b949e" letter-spacing="3">AI AND AUTOMATION  ·  MARKETING AND SEO  ·  DESIGN AND VIDEO  ·  WEB AND E-COMMERCE</text>
 {''.join(rows)}
 <rect width="{W}" height="{H}" fill="url(#fade)"/>
+<text x="{W / 2}" y="32" text-anchor="middle" font-family="{MONO}" font-size="13" fill="#8b949e" letter-spacing="3">AI AND AUTOMATION  ·  MARKETING AND SEO  ·  DESIGN AND VIDEO  ·  WEB AND E-COMMERCE</text>
 <rect x="0.75" y="0.75" width="{W - 1.5}" height="{H - 1.5}" rx="16" fill="none" stroke="#30363d" stroke-width="1.5"/>
 </g>
 </svg>"""
@@ -429,4 +440,117 @@ def footer():
     write("footer.svg", svg)
 
 
-hero(); terminal(); tools(); divider(); footer()
+
+# ======================= BUTTONS =======================
+def icon(kind, c):
+    if kind == "linkedin":
+        return f'<rect x="-11" y="-11" width="22" height="22" rx="5" fill="{c}"/><text x="0" y="5.5" text-anchor="middle" font-family="{SANS}" font-size="14" font-weight="800" fill="#0d1117">in</text>'
+    if kind == "web":
+        return (f'<g fill="none" stroke="{c}" stroke-width="1.8"><circle r="10"/><ellipse rx="4.5" ry="10"/><line x1="-10" y1="0" x2="10" y2="0"/>'
+                f'<path d="M-8.5 -5 H8.5 M-8.5 5 H8.5"/></g>')
+    if kind == "tea":
+        return (f'<g fill="none" stroke="{c}" stroke-width="1.8" stroke-linecap="round"><path d="M-10 -2 H7 V3 A8 8 0 0 1 -1 11 H-2 A8 8 0 0 1 -10 3 Z"/>'
+                f'<path d="M7 0 H9 A3 3 0 0 1 9 6 H6"/><path d="M-5 -6 Q-7 -9 -5 -12 M0 -6 Q-2 -9 0 -12"><animate attributeName="opacity" values="0.2;1;0.2" dur="2s" repeatCount="indefinite"/></path></g>')
+    if kind == "instagram":
+        return f'<g fill="none" stroke="{c}" stroke-width="1.8"><rect x="-10" y="-10" width="20" height="20" rx="6"/><circle r="4.5"/></g><circle cx="5.5" cy="-5.5" r="1.4" fill="{c}"/>'
+    if kind == "mail":
+        return f'<g fill="none" stroke="{c}" stroke-width="1.8" stroke-linejoin="round"><rect x="-11" y="-8" width="22" height="16" rx="3"/><path d="M-10 -6 L0 2 L10 -6"/></g>'
+
+
+def buttons():
+    items = [("linkedin", "LinkedIn", CYAN), ("web", "Portfolio", VIOLET), ("tea", "BrewYourSip", GREEN),
+             ("instagram", "Instagram", PINK), ("mail", "Email", "#f0883e")]
+    for i, (kind, label, c) in enumerate(items):
+        W = int(62 + text_w(label, 16) + 26)
+        H = 48
+        svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{label}">
+<defs>
+<linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c}" stop-opacity="0.9"/><stop offset="1" stop-color="{c}" stop-opacity="0.2"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.12"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></linearGradient>
+<clipPath id="c"><rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="13"/></clipPath>
+</defs>
+<rect x="1" y="1" width="{W - 2}" height="{H - 2}" rx="13" fill="#161b22" stroke="url(#b)" stroke-width="1.5"/>
+<g clip-path="url(#c)"><rect y="0" width="60" height="{H}" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-80;{W + 80};{W + 80}" keyTimes="0;0.35;1" dur="5s" begin="{i * 0.4}s" repeatCount="indefinite"/></rect></g>
+<g transform="translate(30 24)">{icon(kind, c)}</g>
+<text x="52" y="30" font-family="{SANS}" font-size="16" font-weight="600" fill="#e6edf3">{label}</text>
+</svg>"""
+        write(f"btn-{kind}.svg", svg)
+
+
+# ======================= FEATURED CARDS =======================
+def wrap(text, width_px, size):
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        t = (cur + " " + w).strip()
+        if text_w(t, size) > width_px and cur:
+            lines.append(cur); cur = w
+        else:
+            cur = t
+    lines.append(cur)
+    return lines
+
+
+def cube_icon(cx, cy, s, dur, color):
+    vs = [(x, y, z) for x in (-1, 1) for y in (-1, 1) for z in (-1, 1)]
+    edges = [(i, j) for i in range(8) for j in range(i + 1, 8) if sum(a != b for a, b in zip(vs[i], vs[j])) == 1]
+    frames = 18
+    out = []
+    for (i, j) in edges:
+        ds, ops = [], []
+        for k in range(frames + 1):
+            a = (math.pi / 2) * k / frames
+            P = [project(rot_x(rot_y(v, a), math.radians(-28)), cx, cy, s, 6) for v in (vs[i], vs[j])]
+            ds.append(f"M{f(P[0][0])} {f(P[0][1])}L{f(P[1][0])} {f(P[1][1])}")
+            ops.append(f"{0.25 + 0.75 * ((P[0][2] + P[1][2]) / 2 + 1.7) / 3.4:.2f}")
+        out.append(f'<path stroke="{color}" stroke-width="2" stroke-linecap="round" d="{ds[0]}"><animate attributeName="d" dur="{dur}s" repeatCount="indefinite" values="{";".join(ds)}"/>'
+                   f'<animate attributeName="stroke-opacity" dur="{dur}s" repeatCount="indefinite" values="{";".join(ops)}"/></path>')
+    return "".join(out)
+
+
+def cup_icon(cx, cy, c):
+    steam = "".join(
+        f'<path d="M{cx - 14 + i * 14} {cy - 16} q-7 -10 0 -20 q7 -10 0 -20" fill="none" stroke="{c}" stroke-width="2.4" stroke-linecap="round" opacity="0">'
+        f'<animate attributeName="opacity" values="0;0.9;0" dur="2.6s" begin="{i * 0.6}s" repeatCount="indefinite"/>'
+        f'<animateTransform attributeName="transform" type="translate" values="0 6;0 -8" dur="2.6s" begin="{i * 0.6}s" repeatCount="indefinite"/></path>'
+        for i in range(3))
+    return (f'{steam}<path d="M{cx - 30} {cy - 10} H{cx + 24} V{cy + 2} A26 26 0 0 1 {cx - 2} {cy + 28} H{cx - 4} A26 26 0 0 1 {cx - 30} {cy + 2} Z" fill="{c}" fill-opacity="0.15" stroke="{c}" stroke-width="2.4"/>'
+            f'<path d="M{cx + 24} {cy - 4} H{cx + 30} A8 8 0 0 1 {cx + 30} {cy + 12} H{cx + 21}" fill="none" stroke="{c}" stroke-width="2.4"/>'
+            f'<ellipse cx="{cx - 3}" cy="{cy + 34}" rx="36" ry="5" fill="none" stroke="{c}" stroke-opacity="0.5" stroke-width="2"/>')
+
+
+def featured():
+    cards = [
+        ("brewyoursip", "BrewYourSip", "D2C TEA BRAND", GREEN,
+         "D2C tea brand I founded and scaled from zero. I built the storefront, brand identity, Amazon Brand Store and the full AI-integrated marketing engine behind it.",
+         "brewyoursip.com", lambda: cup_icon(70, 88, GREEN)),
+        ("portfolio", "architshahdigital.com", "PORTFOLIO", VIOLET,
+         "My portfolio, with case studies across performance marketing, SEO and AI content workflows.",
+         "architshahdigital.com", lambda: f'<g fill="none">{cube_icon(70, 90, 26, 5, VIOLET)}</g>'),
+    ]
+    W, H = 600, 290
+    for key, title, kicker, c, desc, url, ico in cards:
+        lines = wrap(desc, W - 70, 17)
+        body = "".join(f'<text x="34" y="{186 + i * 25}" font-size="17" fill="#c9d1d9">{ln}</text>' for i, ln in enumerate(lines))
+        svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" aria-label="{title}: {desc}">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient>
+<radialGradient id="glow2" cx="0.12" cy="0.2" r="0.6"><stop offset="0" stop-color="{c}" stop-opacity="0.22"/><stop offset="1" stop-color="{c}" stop-opacity="0"/></radialGradient>
+<linearGradient id="bd" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="{c}"/><stop offset="0.6" stop-color="#30363d"/><stop offset="1" stop-color="#30363d"/></linearGradient>
+<clipPath id="cl"><rect width="{W}" height="{H}" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#cl)" font-family="{SANS}">
+<rect width="{W}" height="{H}" fill="url(#bg)"/>
+<rect width="{W}" height="{H}" fill="url(#glow2)"><animate attributeName="opacity" values="0.6;1;0.6" dur="5s" repeatCount="indefinite"/></rect>
+{ico()}
+<text x="140" y="74" font-family="{MONO}" font-size="13" letter-spacing="3" fill="{c}">{kicker}</text>
+<text x="140" y="108" font-size="30" font-weight="800" fill="#ffffff">{title}</text>
+<line x1="34" y1="148" x2="{W - 34}" y2="148" stroke="#30363d"/>
+{body}
+<text x="34" y="{H - 24}" font-family="{MONO}" font-size="14" fill="{c}">{url} ↗</text>
+<rect x="0.75" y="0.75" width="{W - 1.5}" height="{H - 1.5}" rx="18" fill="none" stroke="url(#bd)" stroke-width="1.5"/>
+</g>
+</svg>"""
+        write(f"card-{key}.svg", svg)
+
+
+hero(); terminal(); tools(); divider(); footer(); buttons(); featured()
